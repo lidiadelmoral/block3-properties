@@ -1,0 +1,4 @@
+spring:
+  application:
+    name: block3-properties
+MYURL: lidiadelmoral.formacion.es
