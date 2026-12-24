@@ -8,6 +8,7 @@ public class Block3PropertiesApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(Block3PropertiesApplication.class, args);
+
     }
 
 }
